@@ -13,7 +13,7 @@ Att jobba i **Linuxmiljö** är väldigt trevligt och jag hjälper gärna till o
 
 ### Läromedel <br>
 Jag kommer att utgå ifrån upplägget i  [W3Scools](https://www.w3schools.com/cpp/) C++ resurs. <br><br>
-Det finns en gratis [pdf-bok](https://drive.google.com/drive/folders/1TE2LhNgyS1osoCbIW8I27yWaD6Gmu9yN), Morgan Augustsson, på Google Drive i kursens mapp "Delad kursmapp TE3APRRPRR01".<br><br>
+Det finns en gratis [pdf-bok](https://drive.google.com/drive/folders/1-2M0E0znXj2OyaYnZSlACqVN61VJc9gC), Morgan Augustsson, på Google Drive i kursens mapp "Delad kursmapp NA3TE3BPRRPRR01".<br><br>
 En bra resurs är också Jan Ekholms webbaserade och fritt tillgängliga [lärobok](http://bin.ceicer.com/C++JanEkholm/book1.html)<br><br>
 Och kanske bäst av allt [W3Scools](https://www.w3schools.com/cpp/) C++ resurs.<br><br>
 [Teckentabell](https://www.rapidtables.com/code/text/ascii-table.html) (Finns fler att välja på. Sök på ASCCI table eller UNICODE table.)<br>
